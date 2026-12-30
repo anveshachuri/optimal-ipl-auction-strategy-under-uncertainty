@@ -16,6 +16,21 @@ Blank always means unknown. It never means zero.
 
 Dates of birth are on the list but are left out here because age is all the model needs.
 
+## Past auction columns
+
+All money is in lakh. 100 lakh is 1 crore.
+
+| Column | Meaning |
+| --- | --- |
+| `how` | `retained` before the auction or `bought` at it |
+| `price_lakh` | Salary if retained, winning bid if bought |
+| `base_price_lakh`, `list_no`, `auction_set`, `previous_team`, `ipl_matches_before` | Bought players only |
+| `role`, `category` | Given by the source for only some auction sets |
+| `right_to_match` | Bought back by the old team with a Right to Match card (2025 only) |
+| `purse_at_auction_lakh` | Published purse when bidding began |
+| `retention_surcharge_lakh` | Purse taken beyond the salaries of retained players |
+| `temporary` | Short replacement deal after the 2025 season was suspended |
+
 ## Links
 
 | Column | Meaning |

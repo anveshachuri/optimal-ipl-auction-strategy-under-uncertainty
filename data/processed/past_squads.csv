@@ -1,0 +1,479 @@
+season,team,player,country,how,price_lakh,base_price_lakh,list_no,auction_set,previous_team,role,category,ipl_matches_before,right_to_match
+2025,CSK,Ruturaj Gaikwad,India,retained,1800,,,,,,,,False
+2025,CSK,Ravindra Jadeja,India,retained,1800,,,,,,,,False
+2025,CSK,Matheesha Pathirana,Sri Lanka,retained,1300,,,,,,,,False
+2025,CSK,Shivam Dube,India,retained,1200,,,,,,,,False
+2025,CSK,MS Dhoni,India,retained,400,,,,,,,,False
+2025,CSK,Noor Ahmad,Afghanistan,bought,1000,200,40,Set 7: capped spin bowlers (SP1),GT,,,23,False
+2025,CSK,Ravichandran Ashwin,India,bought,975,200,20,Set 4: capped all-rounders (AL1),RR,,,212,False
+2025,CSK,Devon Conway,New Zealand,bought,625,200,14,Set 3: capped batters (BA1),CSK,,,23,False
+2025,CSK,Khaleel Ahmed,India,bought,480,200,33,Set 6: capped fast bowlers (FA1),DC,,,57,False
+2025,CSK,Rachin Ravindra,New Zealand,bought,400,150,25,Set 4: capped all-rounders (AL1),CSK,,,10,True
+2025,CSK,Rahul Tripathi,India,bought,340,75,18,Set 3: capped batters (BA1),SRH,,,95,False
+2025,CSK,Anshul Kamboj,India,bought,340,30,126,Accelerated round,MI,All-rounder,Uncapped,3,False
+2025,CSK,Sam Curran,England,bought,240,200,91,Set 14: capped all-rounders (AL2),PBKS,,,59,False
+2025,CSK,Gurjapneet Singh,India,bought,220,30,221,Accelerated round,,Bowler,Uncapped,2,False
+2025,CSK,Nathan Ellis,Australia,bought,200,100,315,Accelerated round,PBKS,Bowler,Capped,16,False
+2025,CSK,Deepak Hooda,India,bought,170,75,165,Accelerated round,LSG,All-rounder,Capped,118,False
+2025,CSK,Jamie Overton,England,bought,150,150,363,Accelerated round,,All-rounder,Capped,,False
+2025,CSK,Vijay Shankar,India,bought,120,30,58,Set 9: uncapped all-rounders (UAL1),GT,,,72,False
+2025,CSK,Vansh Bedi,India,bought,55,30,134,Accelerated round,,Wicket-keeper,Uncapped,,False
+2025,CSK,Shreyas Gopal,India,bought,30,30,78,Set 12: uncapped spin bowlers (USP1),MI,,,52,False
+2025,CSK,Shaik Rasheed,India,bought,30,30,123,Accelerated round,CSK,Batter,Uncapped,,False
+2025,CSK,Mukesh Choudhary,India,bought,30,30,141,Accelerated round,CSK,Bowler,Uncapped,14,False
+2025,CSK,Andre Siddarth,India,bought,30,30,198,Accelerated round,,Batter,Uncapped,,False
+2025,CSK,Kamlesh Nagarkoti,India,bought,30,30,385,Accelerated round,,All-rounder,Uncapped,12,False
+2025,CSK,Ramakrishna Ghosh,India,bought,30,30,425,Accelerated round,,All-rounder,Uncapped,,False
+2025,DC,Axar Patel,India,retained,1650,,,,,,,,False
+2025,DC,Kuldeep Yadav,India,retained,1325,,,,,,,,False
+2025,DC,Tristan Stubbs,South Africa,retained,1000,,,,,,,,False
+2025,DC,Abhishek Porel,India,retained,400,,,,,,,,False
+2025,DC,KL Rahul,India,bought,1400,200,10,Set 2: marquee players (M2),LSG,Wicket-keeper,Capped,132,False
+2025,DC,Mitchell Starc,Australia,bought,1175,200,6,Set 1: marquee players (M1),KKR,Bowler,Capped,41,False
+2025,DC,T. Natarajan,India,bought,1075,200,38,Set 6: capped fast bowlers (FA1),SRH,,,61,False
+2025,DC,Jake Fraser-McGurk,Australia,bought,900,200,15,Set 3: capped batters (BA1),DC,,,9,True
+2025,DC,Mukesh Kumar,India,bought,800,200,110,Set 16: capped fast bowlers (FA2),DC,,,20,True
+2025,DC,Harry Brook,England,bought,625,200,13,Set 3: capped batters (BA1),DC,,,11,False
+2025,DC,Ashutosh Sharma,India,bought,380,30,59,Set 9: uncapped all-rounders (UAL1),PBKS,,,11,False
+2025,DC,Mohit Sharma,India,bought,220,50,72,Set 11: uncapped fast bowlers (UFA1),GT,,,111,False
+2025,DC,Faf du Plessis,South Africa,bought,200,200,85,Set 13: capped batters (BA2),RCB,,,145,False
+2025,DC,Sameer Rizvi,India,bought,95,30,56,Set 9: uncapped all-rounders (UAL1),CSK,,,9,False
+2025,DC,Donovan Ferreira,South Africa,bought,75,75,100,Set 15: capped wicket-keepers (WK2),RR,,,2,False
+2025,DC,Dushmantha Chameera,Sri Lanka,bought,75,75,314,Accelerated round,LSG,Bowler,Capped,13,False
+2025,DC,Karun Nair,India,bought,50,30,48,Set 8: uncapped batters (UBA1),,,,76,False
+2025,DC,Vipraj Nigam,India,bought,50,30,274,Accelerated round,,All-rounder,Uncapped,,False
+2025,DC,Madhav Tiwari,India,bought,40,30,565,Accelerated round,,All-rounder,Uncapped,,False
+2025,DC,Darshan Nalkande,India,bought,30,30,128,Accelerated round,GT,All-rounder,Uncapped,5,False
+2025,DC,Ajay Mandal,India,bought,30,30,272,Accelerated round,CSK,All-rounder,Uncapped,,False
+2025,DC,Manvanth Kumar L,India,bought,30,30,332,Accelerated round,,All-rounder,Uncapped,,False
+2025,DC,Tripurana Vijay,India,bought,30,30,557,Accelerated round,,All-rounder,Uncapped,,False
+2025,GT,Rashid Khan,Afghanistan,retained,1800,,,,,,,,False
+2025,GT,Shubman Gill,India,retained,1650,,,,,,,,False
+2025,GT,Sai Sudharsan,India,retained,850,,,,,,,,False
+2025,GT,Rahul Tewatia,India,retained,400,,,,,,,,False
+2025,GT,Shahrukh Khan,India,retained,400,,,,,,,,False
+2025,GT,Jos Buttler,England,bought,1575,200,1,Set 1: marquee players (M1),RR,Wicket-keeper,Capped,107,False
+2025,GT,Mohammed Siraj,India,bought,1225,200,12,Set 2: marquee players (M2),RCB,Bowler,Capped,93,False
+2025,GT,Kagiso Rabada,South Africa,bought,1075,200,4,Set 1: marquee players (M1),PBKS,Bowler,Capped,80,False
+2025,GT,Prasidh Krishna,India,bought,950,200,37,Set 6: capped fast bowlers (FA1),RR,,,51,False
+2025,GT,Washington Sundar,India,bought,320,200,96,Set 14: capped all-rounders (AL2),SRH,,,61,False
+2025,GT,Sherfane Rutherford,West Indies,bought,260,150,159,Accelerated round,KKR,Batter,Capped,10,False
+2025,GT,Gerald Coetzee,South Africa,bought,240,125,105,Set 16: capped fast bowlers (FA2),MI,,,10,False
+2025,GT,Glenn Phillips,New Zealand,bought,200,200,86,Set 13: capped batters (BA2),SRH,,,8,False
+2025,GT,Sai Kishore,India,bought,200,75,168,Accelerated round,GT,All-rounder,Capped,10,True
+2025,GT,Mahipal Lomror,India,bought,170,30,55,Set 9: uncapped all-rounders (UAL1),RCB,,,40,False
+2025,GT,Arshad Khan,India,bought,130,30,127,Accelerated round,LSG,All-rounder,Uncapped,10,False
+2025,GT,Gurnoor Brar,India,bought,130,30,140,Accelerated round,GT,Bowler,Uncapped,1,False
+2025,GT,Ishant Sharma,India,bought,75,75,182,Accelerated round,DC,Bowler,Capped,109,False
+2025,GT,Jayant Yadav,India,bought,75,75,245,Accelerated round,GT,All-rounder,Capped,20,False
+2025,GT,Karim Janat,Afghanistan,bought,75,30,405,Accelerated round,,All-rounder,Capped,,False
+2025,GT,Kumar Kushagra,India,bought,65,30,63,Set 10: uncapped wicket-keepers (UWK1),GT,,,,False
+2025,GT,Nishant Sindhu,India,bought,30,30,60,Set 9: uncapped all-rounders (UAL1),CSK,,,,False
+2025,GT,Anuj Rawat,India,bought,30,30,65,Set 10: uncapped wicket-keepers (UWK1),RCB,,,24,False
+2025,GT,Manav Suthar,India,bought,30,30,83,Set 12: uncapped spin bowlers (USP1),GT,,,,False
+2025,GT,Kulwant Khejroliya,India,bought,30,30,346,Accelerated round,,Bowler,Uncapped,7,False
+2025,KKR,Rinku Singh,India,retained,1300,,,,,,,,False
+2025,KKR,Varun Chakravarthy,India,retained,1200,,,,,,,,False
+2025,KKR,Sunil Narine,West Indies,retained,1200,,,,,,,,False
+2025,KKR,Andre Russell,West Indies,retained,1200,,,,,,,,False
+2025,KKR,Ramandeep Singh,India,retained,400,,,,,,,,False
+2025,KKR,Harshit Rana,India,retained,400,,,,,,,,False
+2025,KKR,Venkatesh Iyer,India,bought,2375,200,21,Set 4: capped all-rounders (AL1),KKR,,,51,False
+2025,KKR,Anrich Nortje,South Africa,bought,650,200,39,Set 6: capped fast bowlers (FA1),DC,,,46,False
+2025,KKR,Quinton de Kock,South Africa,bought,360,200,28,Set 5: capped wicket-keepers (WK1),LSG,,,107,False
+2025,KKR,Angkrish Raghuvanshi,India,bought,300,30,49,Set 8: uncapped batters (UBA1),KKR,,,10,False
+2025,KKR,Spencer Johnson,Australia,bought,280,200,179,Accelerated round,GT,Bowler,Capped,5,False
+2025,KKR,Rahmanullah Gurbaz,Afghanistan,bought,200,200,29,Set 5: capped wicket-keepers (WK1),KKR,,,14,False
+2025,KKR,Moeen Ali,England,bought,200,200,,,,All-rounder,,,False
+2025,KKR,Vaibhav Arora,India,bought,180,30,69,Set 11: uncapped fast bowlers (UFA1),KKR,,,20,False
+2025,KKR,Rovman Powell,West Indies,bought,150,150,87,Set 13: capped batters (BA2),RR,,,27,False
+2025,KKR,Ajinkya Rahane,India,bought,150,150,88,Set 13: capped batters (BA2),CSK,,,185,False
+2025,KKR,Manish Pandey,India,bought,75,75,157,Accelerated round,KKR,Batter,Capped,171,False
+2025,KKR,Umran Malik,India,bought,75,75,180,Accelerated round,SRH,Bowler,Capped,26,False
+2025,KKR,Anukul Roy,India,bought,40,30,130,Accelerated round,KKR,All-rounder,Uncapped,11,False
+2025,KKR,Luvnith Sisodia,India,bought,30,30,66,Set 10: uncapped wicket-keepers (UWK1),,,,,False
+2025,KKR,Mayank Markande,India,bought,30,30,79,Set 12: uncapped spin bowlers (USP1),SRH,,,37,False
+2025,LSG,Nicholas Pooran,West Indies,retained,2100,,,,,,,,False
+2025,LSG,Ravi Bishnoi,India,retained,1100,,,,,,,,False
+2025,LSG,Mayank Yadav,India,retained,1100,,,,,,,,False
+2025,LSG,Mohsin Khan,India,retained,400,,,,,,,,False
+2025,LSG,Ayush Badoni,India,retained,400,,,,,,,,False
+2025,LSG,Rishabh Pant,India,bought,2700,200,3,Set 1: marquee players (M1),DC,Batter,Capped,111,False
+2025,LSG,Avesh Khan,India,bought,975,200,36,Set 6: capped fast bowlers (FA1),RR,,,63,False
+2025,LSG,Akash Deep,India,bought,800,100,106,Set 16: capped fast bowlers (FA2),RCB,,,8,False
+2025,LSG,David Miller,South Africa,bought,750,150,9,Set 2: marquee players (M2),GT,Batter,Capped,130,False
+2025,LSG,Abdul Samad,India,bought,420,30,57,Set 9: uncapped all-rounders (UAL1),SRH,,,50,False
+2025,LSG,Mitchell Marsh,Australia,bought,340,200,22,Set 4: capped all-rounders (AL1),DC,,,42,False
+2025,LSG,Shahbaz Ahmed,India,bought,240,100,162,Accelerated round,SRH,All-rounder,Capped,55,False
+2025,LSG,Aiden Markram,South Africa,bought,200,200,16,Set 3: capped batters (BA1),SRH,,,44,False
+2025,LSG,Manimaran Siddharth,India,bought,75,30,150,Accelerated round,LSG,Bowler,Uncapped,3,False
+2025,LSG,Matthew Breetzke,South Africa,bought,75,75,231,Accelerated round,,Batter,Capped,,False
+2025,LSG,Shamar Joseph,West Indies,bought,75,75,316,Accelerated round,LSG,Bowler,Capped,1,True
+2025,LSG,Aryan Juyal,India,bought,30,30,62,Set 10: uncapped wicket-keepers (UWK1),,,,,False
+2025,LSG,Himmat Singh,India,bought,30,30,124,Accelerated round,,Batter,Uncapped,,False
+2025,LSG,Digvesh Rathi,India,bought,30,30,151,Accelerated round,,Bowler,Uncapped,3,False
+2025,LSG,Rajvardhan Hangargekar,India,bought,30,30,203,Accelerated round,CSK,All-rounder,Uncapped,2,False
+2025,LSG,Arshin Kulkarni,India,bought,30,30,205,Accelerated round,LSG,All-rounder,Uncapped,2,False
+2025,LSG,Akash Singh,India,bought,30,30,220,Accelerated round,SRH,Bowler,Uncapped,7,False
+2025,LSG,Prince Yadav,India,bought,30,30,350,Accelerated round,,All-rounder,Uncapped,,False
+2025,LSG,Yuvraj Chaudhary,India,bought,30,30,382,Accelerated round,,All-rounder,Uncapped,,False
+2025,MI,Jasprit Bumrah,India,retained,1800,,,,,,,,False
+2025,MI,Suryakumar Yadav,India,retained,1635,,,,,,,,False
+2025,MI,Hardik Pandya,India,retained,1635,,,,,,,,False
+2025,MI,Rohit Sharma,India,retained,1630,,,,,,,,False
+2025,MI,Tilak Varma,India,retained,800,,,,,,,,False
+2025,MI,Trent Boult,New Zealand,bought,1250,200,34,Set 6: capped fast bowlers (FA1),RR,,,104,False
+2025,MI,Deepak Chahar,India,bought,925,200,104,Set 16: capped fast bowlers (FA2),CSK,,,81,False
+2025,MI,Naman Dhir,India,bought,525,30,54,Set 9: uncapped all-rounders (UAL1),MI,,,7,True
+2025,MI,Will Jacks,England,bought,525,200,166,Accelerated round,RCB,All-rounder,Capped,8,False
+2025,MI,Allah Mohammad Ghazanfar,Afghanistan,bought,480,75,111,Set 17: capped spin bowlers (SP2),KKR,,,,False
+2025,MI,Mitchell Santner,New Zealand,bought,200,200,244,Accelerated round,CSK,All-rounder,Capped,18,False
+2025,MI,Ryan Rickelton,South Africa,bought,100,100,103,Set 15: capped wicket-keepers (WK2),,,,,False
+2025,MI,Reece Topley,England,bought,75,75,258,Accelerated round,RCB,Bowler,Capped,5,False
+2025,MI,Lizaad Williams,South Africa,bought,75,75,259,Accelerated round,DC,Bowler,Capped,2,False
+2025,MI,Robin Minz,India,bought,65,30,64,Set 10: uncapped wicket-keepers (UWK1),GT,,,,False
+2025,MI,Karn Sharma,India,bought,50,50,81,Set 12: uncapped spin bowlers (USP1),RCB,,,84,False
+2025,MI,Arjun Tendulkar,India,bought,30,30,146,Accelerated round,MI,Bowler,Uncapped,5,False
+2025,MI,Ashwani Kumar,India,bought,30,30,217,Accelerated round,,Bowler,Uncapped,,False
+2025,MI,Krishnan Shrijith,India,bought,30,30,281,Accelerated round,,All-rounder,Uncapped,,False
+2025,MI,Raj Angad Bawa,India,bought,30,30,329,Accelerated round,,All-rounder,Uncapped,2,False
+2025,MI,Bevon Jacobs,New Zealand,bought,30,30,453,Accelerated round,,Batter,Uncapped,,False
+2025,MI,Vignesh Puthur,India,bought,30,30,572,Accelerated round,,All-rounder,Uncapped,,False
+2025,MI,Satyanarayana Raju,India,bought,30,30,,,,Bowler,,,False
+2025,PBKS,Shashank Singh,India,retained,550,,,,,,,,False
+2025,PBKS,Prabhsimran Singh,India,retained,400,,,,,,,,False
+2025,PBKS,Shreyas Iyer,India,bought,2675,200,2,Set 1: marquee players (M1),KKR,Batter,Capped,116,False
+2025,PBKS,Arshdeep Singh,India,bought,1800,200,5,Set 1: marquee players (M1),PBKS,Bowler,Capped,65,True
+2025,PBKS,Yuzvendra Chahal,India,bought,1800,200,7,Set 2: marquee players (M2),RR,Bowler,Capped,160,False
+2025,PBKS,Marcus Stoinis,Australia,bought,1100,200,26,Set 4: capped all-rounders (AL1),LSG,,,96,False
+2025,PBKS,Marco Jansen,South Africa,bought,700,125,92,Set 14: capped all-rounders (AL2),SRH,,,21,False
+2025,PBKS,Glenn Maxwell,Australia,bought,420,200,23,Set 4: capped all-rounders (AL1),RCB,,,134,False
+2025,PBKS,Nehal Wadhera,India,bought,420,30,52,Set 8: uncapped batters (UBA1),MI,,,20,False
+2025,PBKS,Priyansh Arya,India,bought,380,30,269,Accelerated round,,All-rounder,Uncapped,,False
+2025,PBKS,Josh Inglis,Australia,bought,260,200,102,Set 15: capped wicket-keepers (WK2),,,,,False
+2025,PBKS,Azmatullah Omarzai,Afghanistan,bought,240,150,167,Accelerated round,GT,All-rounder,Capped,7,False
+2025,PBKS,Lockie Ferguson,New Zealand,bought,200,200,108,Set 16: capped fast bowlers (FA2),RCB,,,45,False
+2025,PBKS,Vijaykumar Vyshak,India,bought,180,30,76,Set 11: uncapped fast bowlers (UFA1),RCB,,,11,False
+2025,PBKS,Yash Thakur,India,bought,160,30,74,Set 11: uncapped fast bowlers (UFA1),LSG,,,19,False
+2025,PBKS,Harpreet Brar,India,bought,150,30,53,Set 9: uncapped all-rounders (UAL1),PBKS,,,41,False
+2025,PBKS,Aaron Hardie,Australia,bought,125,125,308,Accelerated round,,All-rounder,Capped,,False
+2025,PBKS,Vishnu Vinod,India,bought,95,30,67,Set 10: uncapped wicket-keepers (UWK1),MI,,,6,False
+2025,PBKS,Kuldeep Sen,India,bought,80,75,257,Accelerated round,RR,Bowler,Capped,12,False
+2025,PBKS,Xavier Bartlett,Australia,bought,80,75,366,Accelerated round,,Bowler,Capped,,False
+2025,PBKS,Harnoor Singh,India,bought,30,30,195,Accelerated round,,Batter,Uncapped,,False
+2025,PBKS,Praveen Dubey,India,bought,30,30,271,Accelerated round,DC,All-rounder,Uncapped,4,False
+2025,PBKS,Musheer Khan,India,bought,30,30,331,Accelerated round,,All-rounder,Uncapped,,False
+2025,PBKS,Suryansh Shedge,India,bought,30,30,334,Accelerated round,,All-rounder,Uncapped,,False
+2025,PBKS,Pyla Avinash,India,bought,30,30,416,Accelerated round,,Batter,Uncapped,,False
+2025,RCB,Virat Kohli,India,retained,2100,,,,,,,,False
+2025,RCB,Rajat Patidar,India,retained,1100,,,,,,,,False
+2025,RCB,Yash Dayal,India,retained,500,,,,,,,,False
+2025,RCB,Josh Hazlewood,Australia,bought,1250,200,35,Set 6: capped fast bowlers (FA1),,,,27,False
+2025,RCB,Phil Salt,England,bought,1150,200,31,Set 5: capped wicket-keepers (WK1),KKR,,,21,False
+2025,RCB,Jitesh Sharma,India,bought,1100,100,32,Set 5: capped wicket-keepers (WK1),PBKS,,,40,False
+2025,RCB,Bhuvneshwar Kumar,India,bought,1075,200,109,Set 16: capped fast bowlers (FA2),SRH,,,176,False
+2025,RCB,Liam Livingstone,England,bought,875,200,8,Set 2: marquee players (M2),PBKS,All-rounder,Capped,39,False
+2025,RCB,Rasikh Salam,India,bought,600,30,70,Set 11: uncapped fast bowlers (UFA1),DC,,,11,False
+2025,RCB,Krunal Pandya,India,bought,575,200,94,Set 14: capped all-rounders (AL2),LSG,,,127,False
+2025,RCB,Tim David,Australia,bought,300,200,164,Accelerated round,MI,All-rounder,Capped,38,False
+2025,RCB,Suyash Sharma,India,bought,260,30,80,Set 12: uncapped spin bowlers (USP1),KKR,,,13,False
+2025,RCB,Jacob Bethell,England,bought,260,125,306,Accelerated round,,All-rounder,Capped,,False
+2025,RCB,Devdutt Padikkal,India,bought,200,200,17,Set 3: capped batters (BA1),LSG,,,64,False
+2025,RCB,Nuwan Thushara,Sri Lanka,bought,160,75,183,Accelerated round,MI,Bowler,Capped,7,False
+2025,RCB,Romario Shepherd,West Indies,bought,150,150,169,Accelerated round,MI,All-rounder,Capped,10,False
+2025,RCB,Lungi Ngidi,South Africa,bought,100,30,369,Accelerated round,DC,Bowler,Capped,,False
+2025,RCB,Swapnil Singh,India,bought,50,30,131,Accelerated round,RCB,All-rounder,Uncapped,14,True
+2025,RCB,Swastik Chikara,India,bought,30,30,118,Accelerated round,DC,Batter,Uncapped,,False
+2025,RCB,Manoj Bhandage,India,bought,30,30,270,Accelerated round,RCB,All-rounder,Uncapped,,False
+2025,RCB,Mohit Rathee,India,bought,30,30,296,Accelerated round,,Bowler,Uncapped,1,False
+2025,RCB,Abhinandan Singh,India,bought,30,30,401,Accelerated round,,Bowler,Uncapped,,False
+2025,RR,Sanju Samson,India,retained,1800,,,,,,,,False
+2025,RR,Yashasvi Jaiswal,India,retained,1800,,,,,,,,False
+2025,RR,Dhruv Jurel,India,retained,1400,,,,,,,,False
+2025,RR,Riyan Parag,India,retained,1400,,,,,,,,False
+2025,RR,Shimron Hetmyer,West Indies,retained,1100,,,,,,,,False
+2025,RR,Sandeep Sharma,India,retained,400,,,,,,,,False
+2025,RR,Jofra Archer,England,bought,1250,200,575,Set 6: capped fast bowlers (FA1),,,,40,False
+2025,RR,Tushar Deshpande,India,bought,650,100,107,Set 16: capped fast bowlers (FA2),CSK,,,36,False
+2025,RR,Wanindu Hasaranga,Sri Lanka,bought,525,200,42,Set 7: capped spin bowlers (SP1),SRH,,,26,False
+2025,RR,Maheesh Theekshana,Sri Lanka,bought,440,200,44,Set 7: capped spin bowlers (SP1),CSK,,,27,False
+2025,RR,Nitish Rana,India,bought,420,150,95,Set 14: capped all-rounders (AL2),KKR,,,107,False
+2025,RR,Fazalhaq Farooqi,Afghanistan,bought,200,200,252,Accelerated round,SRH,Bowler,Capped,7,False
+2025,RR,Kwena Maphaka,South Africa,bought,150,75,256,Accelerated round,MI,Bowler,Capped,2,False
+2025,RR,Akash Madhwal,India,bought,120,30,71,Set 11: uncapped fast bowlers (UFA1),MI,,,12,False
+2025,RR,Vaibhav Sooryavanshi,India,bought,110,30,491,Accelerated round,,Batter,Uncapped,,False
+2025,RR,Shubham Dubey,India,bought,80,30,120,Accelerated round,RR,Batter,Uncapped,4,False
+2025,RR,Yudhvir Singh,India,bought,35,30,201,Accelerated round,LSG,All-rounder,Uncapped,5,False
+2025,RR,Kumar Kartikeya,India,bought,30,30,82,Set 12: uncapped spin bowlers (USP1),MI,,,12,False
+2025,RR,Kunal Rathore,India,bought,30,30,138,Accelerated round,RR,Wicket-keeper,Uncapped,,False
+2025,RR,Ashok Sharma,India,bought,30,30,470,Accelerated round,,Bowler,Uncapped,,False
+2025,SRH,Heinrich Klaasen,South Africa,retained,2300,,,,,,,,False
+2025,SRH,Pat Cummins,Australia,retained,1800,,,,,,,,False
+2025,SRH,Abhishek Sharma,India,retained,1400,,,,,,,,False
+2025,SRH,Travis Head,Australia,retained,1400,,,,,,,,False
+2025,SRH,Nitish Kumar Reddy,India,retained,600,,,,,,,,False
+2025,SRH,Ishan Kishan,India,bought,1125,200,30,Set 5: capped wicket-keepers (WK1),MI,,,104,False
+2025,SRH,Mohammed Shami,India,bought,1000,200,11,Set 2: marquee players (M2),GT,Bowler,Capped,110,False
+2025,SRH,Harshal Patel,India,bought,800,200,24,Set 4: capped all-rounders (AL1),PBKS,,,106,False
+2025,SRH,Rahul Chahar,India,bought,320,100,41,Set 7: capped spin bowlers (SP1),PBKS,,,78,False
+2025,SRH,Abhinav Manohar,India,bought,320,30,47,Set 8: uncapped batters (UBA1),GT,,,18,False
+2025,SRH,Adam Zampa,Australia,bought,240,200,45,Set 7: capped spin bowlers (SP1),RR,,,20,False
+2025,SRH,Simarjeet Singh,India,bought,150,30,73,Set 11: uncapped fast bowlers (UFA1),CSK,,,10,False
+2025,SRH,Eshan Malinga,Sri Lanka,bought,120,30,529,Accelerated round,,Bowler,Uncapped,,False
+2025,SRH,Jaydev Unadkat,India,bought,100,100,185,Accelerated round,SRH,Bowler,Capped,105,False
+2025,SRH,Brydon Carse,England,bought,100,100,307,Accelerated round,,All-rounder,Capped,,False
+2025,SRH,Kamindu Mendis,Sri Lanka,bought,75,75,311,Accelerated round,,All-rounder,Capped,,False
+2025,SRH,Zeeshan Ansari,India,bought,40,30,147,Accelerated round,,Bowler,Uncapped,,False
+2025,SRH,Atharva Taide,India,bought,30,30,51,Set 8: uncapped batters (UBA1),PBKS,,,9,False
+2025,SRH,Sachin Baby,India,bought,30,30,193,Accelerated round,SRH,Batter,Uncapped,19,False
+2025,SRH,Aniket Verma,India,bought,30,30,325,Accelerated round,,Batter,Uncapped,,False
+2026,CSK,Ruturaj Gaikwad,India,retained,1800,,,,,,,,False
+2026,CSK,Sanju Samson,India,retained,1800,,,,,,,,False
+2026,CSK,Shivam Dube,India,retained,1200,,,,,,,,False
+2026,CSK,Noor Ahmad,Afghanistan,retained,1000,,,,,,,,False
+2026,CSK,Khaleel Ahmed,India,retained,480,,,,,,,,False
+2026,CSK,MS Dhoni,India,retained,400,,,,,,,,False
+2026,CSK,Anshul Kamboj,India,retained,340,,,,,,,,False
+2026,CSK,Dewald Brevis,South Africa,retained,220,,,,,,,,False
+2026,CSK,Gurjapneet Singh,India,retained,220,,,,,,,,False
+2026,CSK,Nathan Ellis,Australia,retained,200,,,,,,,,False
+2026,CSK,Jamie Overton,England,retained,150,,,,,,,,False
+2026,CSK,Mukesh Choudhary,India,retained,30,,,,,,,,False
+2026,CSK,Ramakrishna Ghosh,India,retained,30,,,,,,,,False
+2026,CSK,Shreyas Gopal,India,retained,30,,,,,,,,False
+2026,CSK,Ayush Mhatre,India,retained,30,,,,,,,,False
+2026,CSK,Urvil Patel,India,retained,30,,,,,,,,False
+2026,CSK,Prashant Veer,India,bought,1420,30,50,Set 7: uncapped all-rounders (UAL1),,,,0,False
+2026,CSK,Kartik Sharma,India,bought,1420,30,55,Set 8: uncapped wicket-keepers (UWK1),,,,,False
+2026,CSK,Rahul Chahar,India,bought,520,100,31,Set 5: capped spin bowlers (SP1),SRH,,,80,False
+2026,CSK,Matt Henry,New Zealand,bought,200,200,25,Set 4: capped fast bowlers (FA1),,,,6,False
+2026,CSK,Akeal Hosein,West Indies,bought,200,200,32,Set 5: capped spin bowlers (SP1),,,,1,False
+2026,CSK,Matthew Short,Australia,bought,150,150,87,Accelerated round,,All-rounder,Capped,6,False
+2026,CSK,Sarfaraz Khan,India,bought,75,75,4,Set 1: capped batters (BA1),,,,50,False
+2026,CSK,Zak Foulkes,New Zealand,bought,75,75,82,Accelerated round,,All-rounder,Capped,,False
+2026,CSK,Aman Khan,India,bought,40,30,119,Accelerated round,,All-rounder,Uncapped,12,False
+2026,DC,Axar Patel,India,retained,1650,,,,,,,,False
+2026,DC,KL Rahul,India,retained,1400,,,,,,,,False
+2026,DC,Kuldeep Yadav,India,retained,1325,,,,,,,,False
+2026,DC,Mitchell Starc,Australia,retained,1175,,,,,,,,False
+2026,DC,T. Natarajan,India,retained,1075,,,,,,,,False
+2026,DC,Tristan Stubbs,South Africa,retained,1000,,,,,,,,False
+2026,DC,Mukesh Kumar,India,retained,800,,,,,,,,False
+2026,DC,Nitish Rana,India,retained,420,,,,,,,,False
+2026,DC,Abhishek Porel,India,retained,400,,,,,,,,False
+2026,DC,Ashutosh Sharma,India,retained,380,,,,,,,,False
+2026,DC,Sameer Rizvi,India,retained,95,,,,,,,,False
+2026,DC,Dushmantha Chameera,Sri Lanka,retained,75,,,,,,,,False
+2026,DC,Karun Nair,India,retained,50,,,,,,,,False
+2026,DC,Vipraj Nigam,India,retained,50,,,,,,,,False
+2026,DC,Madhav Tiwari,India,retained,40,,,,,,,,False
+2026,DC,Ajay Mandal,India,retained,30,,,,,,,,False
+2026,DC,Tripurana Vijay,India,retained,30,,,,,,,,False
+2026,DC,Auqib Nabi,India,bought,840,30,41,Set 7: uncapped all-rounders (UAL1),,,,0,False
+2026,DC,Pathum Nissanka,Sri Lanka,bought,400,75,75,Accelerated round,,Batter,Capped,,False
+2026,DC,David Miller,South Africa,bought,200,200,5,Set 1: capped batters (BA1),LSG,,,141,False
+2026,DC,Ben Duckett,England,bought,200,200,18,Set 3: capped wicket-keepers (WK1),,,,,False
+2026,DC,Kyle Jamieson,New Zealand,bought,200,200,96,Accelerated round,PBKS,Bowler,Capped,13,False
+2026,DC,Lungi Ngidi,South Africa,bought,200,200,99,Accelerated round,RCB,Bowler,Capped,16,False
+2026,DC,Prithvi Shaw,India,bought,75,75,6,Set 1: capped batters (BA1),,,,79,False
+2026,DC,Sahil Parakh,India,bought,30,30,176,Accelerated round,,Batter,Uncapped,,False
+2026,GT,Rashid Khan,Afghanistan,retained,1800,,,,,,,,False
+2026,GT,Shubman Gill,India,retained,1650,,,,,,,,False
+2026,GT,Jos Buttler,England,retained,1575,,,,,,,,False
+2026,GT,Mohammed Siraj,India,retained,1225,,,,,,,,False
+2026,GT,Kagiso Rabada,South Africa,retained,1075,,,,,,,,False
+2026,GT,Prasidh Krishna,India,retained,950,,,,,,,,False
+2026,GT,Sai Sudharsan,India,retained,850,,,,,,,,False
+2026,GT,Rahul Tewatia,India,retained,400,,,,,,,,False
+2026,GT,Shahrukh Khan,India,retained,400,,,,,,,,False
+2026,GT,Washington Sundar,India,retained,320,,,,,,,,False
+2026,GT,Sai Kishore,India,retained,200,,,,,,,,False
+2026,GT,Glenn Phillips,New Zealand,retained,200,,,,,,,,False
+2026,GT,Arshad Khan,India,retained,130,,,,,,,,False
+2026,GT,Gurnoor Brar,India,retained,130,,,,,,,,False
+2026,GT,Ishant Sharma,India,retained,75,,,,,,,,False
+2026,GT,Jayant Yadav,India,retained,75,,,,,,,,False
+2026,GT,Kumar Kushagra,India,retained,65,,,,,,,,False
+2026,GT,Anuj Rawat,India,retained,30,,,,,,,,False
+2026,GT,Manav Suthar,India,retained,30,,,,,,,,False
+2026,GT,Nishant Sindhu,India,retained,30,,,,,,,,False
+2026,GT,Jason Holder,West Indies,bought,700,200,83,Accelerated round,,All-rounder,Capped,46,False
+2026,GT,Tom Banton,England,bought,200,200,88,Accelerated round,,Wicket-keeper,Capped,2,False
+2026,GT,Ashok Sharma,India,bought,90,30,60,Set 9: uncapped fast bowlers (UFA1),RR,,,,False
+2026,GT,Luke Wood,England,bought,75,75,170,Accelerated round,,Bowler,Capped,2,False
+2026,GT,Prithvi Raj,India,bought,30,30,143,Accelerated round,,Bowler,Uncapped,2,False
+2026,KKR,Rinku Singh,India,retained,1300,,,,,,,,False
+2026,KKR,Sunil Narine,West Indies,retained,1200,,,,,,,,False
+2026,KKR,Varun Chakravarthy,India,retained,1200,,,,,,,,False
+2026,KKR,Harshit Rana,India,retained,400,,,,,,,,False
+2026,KKR,Ramandeep Singh,India,retained,400,,,,,,,,False
+2026,KKR,Angkrish Raghuvanshi,India,retained,300,,,,,,,,False
+2026,KKR,Vaibhav Arora,India,retained,180,,,,,,,,False
+2026,KKR,Ajinkya Rahane,India,retained,150,,,,,,,,False
+2026,KKR,Rovman Powell,West Indies,retained,150,,,,,,,,False
+2026,KKR,Manish Pandey,India,retained,75,,,,,,,,False
+2026,KKR,Umran Malik,India,retained,75,,,,,,,,False
+2026,KKR,Anukul Roy,India,retained,40,,,,,,,,False
+2026,KKR,Cameron Green,Australia,bought,2520,200,3,Set 1: capped batters (BA1),,,,29,False
+2026,KKR,Matheesha Pathirana,Sri Lanka,bought,1800,200,29,Set 4: capped fast bowlers (FA1),CSK,,,32,False
+2026,KKR,Mustafizur Rahman,Bangladesh,bought,920,200,101,Accelerated round,DC,Bowler,Capped,60,False
+2026,KKR,Tejasvi Dahiya,India,bought,300,30,56,Set 8: uncapped wicket-keepers (UWK1),,,,,False
+2026,KKR,Rachin Ravindra,New Zealand,bought,200,200,13,Set 2: capped all-rounders (AL1),CSK,,,18,False
+2026,KKR,Finn Allen,New Zealand,bought,200,200,14,Set 3: capped wicket-keepers (WK1),,,,0,False
+2026,KKR,Tim Seifert,New Zealand,bought,150,150,95,Accelerated round,RCB,Wicket-keeper,Capped,3,False
+2026,KKR,Akash Deep,India,bought,100,100,22,Set 4: capped fast bowlers (FA1),LSG,,,14,False
+2026,KKR,Rahul Tripathi,India,bought,75,75,78,Accelerated round,CSK,Batter,Capped,100,False
+2026,KKR,Kartik Tyagi,India,bought,30,30,63,Set 9: uncapped fast bowlers (UFA1),,,,20,False
+2026,KKR,Prashant Solanki,India,bought,30,30,69,Set 10: uncapped spin bowlers (USP1),,,,2,False
+2026,KKR,Sarthak Ranjan,India,bought,30,30,299,Accelerated round,,All-rounder,Uncapped,,False
+2026,KKR,Daksh Kamra,India,bought,30,30,322,Accelerated round,,All-rounder,Uncapped,,False
+2026,LSG,Rishabh Pant,India,retained,2700,,,,,,,,False
+2026,LSG,Nicholas Pooran,West Indies,retained,2100,,,,,,,,False
+2026,LSG,Mayank Yadav,India,retained,1100,,,,,,,,False
+2026,LSG,Mohammed Shami,India,retained,1000,,,,,,,,False
+2026,LSG,Avesh Khan,India,retained,975,,,,,,,,False
+2026,LSG,Abdul Samad,India,retained,420,,,,,,,,False
+2026,LSG,Ayush Badoni,India,retained,400,,,,,,,,False
+2026,LSG,Mohsin Khan,India,retained,400,,,,,,,,False
+2026,LSG,Mitchell Marsh,Australia,retained,340,,,,,,,,False
+2026,LSG,Shahbaz Ahmed,India,retained,240,,,,,,,,False
+2026,LSG,Aiden Markram,South Africa,retained,200,,,,,,,,False
+2026,LSG,Manimaran Siddharth,India,retained,75,,,,,,,,False
+2026,LSG,Matthew Breetzke,South Africa,retained,75,,,,,,,,False
+2026,LSG,Akash Singh,India,retained,30,,,,,,,,False
+2026,LSG,Arjun Tendulkar,India,retained,30,,,,,,,,False
+2026,LSG,Arshin Kulkarni,India,retained,30,,,,,,,,False
+2026,LSG,Himmat Singh,India,retained,30,,,,,,,,False
+2026,LSG,Digvesh Rathi,India,retained,30,,,,,,,,False
+2026,LSG,Prince Yadav,India,retained,30,,,,,,,,False
+2026,LSG,Josh Inglis,Australia,bought,860,200,91,Accelerated round,PBKS,Wicket-keeper,Capped,11,False
+2026,LSG,Mukul Choudhary,India,bought,260,30,53,Set 8: uncapped wicket-keepers (UWK1),,,,,False
+2026,LSG,Akshat Raghuwanshi,India,bought,220,30,115,Accelerated round,,Batter,Uncapped,,False
+2026,LSG,Wanindu Hasaranga,Sri Lanka,bought,200,200,8,Set 2: capped all-rounders (AL1),RR,,,37,False
+2026,LSG,Anrich Nortje,South Africa,bought,200,200,28,Set 4: capped fast bowlers (FA1),KKR,,,48,False
+2026,LSG,Naman Tiwari,India,bought,100,30,62,Set 9: uncapped fast bowlers (UFA1),,,,,False
+2026,MI,Jasprit Bumrah,India,retained,1800,,,,,,,,False
+2026,MI,Hardik Pandya,India,retained,1635,,,,,,,,False
+2026,MI,Suryakumar Yadav,India,retained,1635,,,,,,,,False
+2026,MI,Rohit Sharma,India,retained,1630,,,,,,,,False
+2026,MI,Trent Boult,New Zealand,retained,1250,,,,,,,,False
+2026,MI,Deepak Chahar,India,retained,925,,,,,,,,False
+2026,MI,Tilak Varma,India,retained,800,,,,,,,,False
+2026,MI,Will Jacks,England,retained,525,,,,,,,,False
+2026,MI,Naman Dhir,India,retained,525,,,,,,,,False
+2026,MI,Allah Mohammad Ghazanfar,Afghanistan,retained,480,,,,,,,,False
+2026,MI,Sherfane Rutherford,West Indies,retained,260,,,,,,,,False
+2026,MI,Shardul Thakur,India,retained,200,,,,,,,,False
+2026,MI,Mitchell Santner,New Zealand,retained,200,,,,,,,,False
+2026,MI,Ryan Rickelton,South Africa,retained,100,,,,,,,,False
+2026,MI,Corbin Bosch,South Africa,retained,75,,,,,,,,False
+2026,MI,Robin Minz,India,retained,65,,,,,,,,False
+2026,MI,Raj Angad Bawa,India,retained,30,,,,,,,,False
+2026,MI,Ashwani Kumar,India,retained,30,,,,,,,,False
+2026,MI,Raghu Sharma,India,retained,30,,,,,,,,False
+2026,MI,Mayank Markande,India,retained,30,,,,,,,,False
+2026,MI,Quinton de Kock,South Africa,bought,100,100,17,Set 3: capped wicket-keepers (WK1),KKR,,,115,False
+2026,MI,Danish Malewar,India,bought,30,30,111,Accelerated round,,Batter,Uncapped,,False
+2026,MI,Mayank Rawat,India,bought,30,30,124,Accelerated round,,All-rounder,Uncapped,,False
+2026,MI,Mohammad Izhar,India,bought,30,30,137,Accelerated round,,Bowler,Uncapped,,False
+2026,MI,Atharva Ankolekar,India,bought,30,30,239,Accelerated round,,All-rounder,Uncapped,,False
+2026,PBKS,Shreyas Iyer,India,retained,2675,,,,,,,,False
+2026,PBKS,Arshdeep Singh,India,retained,1800,,,,,,,,False
+2026,PBKS,Yuzvendra Chahal,India,retained,1800,,,,,,,,False
+2026,PBKS,Marcus Stoinis,Australia,retained,1100,,,,,,,,False
+2026,PBKS,Marco Jansen,South Africa,retained,700,,,,,,,,False
+2026,PBKS,Shashank Singh,India,retained,550,,,,,,,,False
+2026,PBKS,Nehal Wadhera,India,retained,420,,,,,,,,False
+2026,PBKS,Prabhsimran Singh,India,retained,400,,,,,,,,False
+2026,PBKS,Priyansh Arya,India,retained,380,,,,,,,,False
+2026,PBKS,Mitchell Owen,Australia,retained,300,,,,,,,,False
+2026,PBKS,Azmatullah Omarzai,Afghanistan,retained,240,,,,,,,,False
+2026,PBKS,Lockie Ferguson,New Zealand,retained,200,,,,,,,,False
+2026,PBKS,Vijaykumar Vyshak,India,retained,180,,,,,,,,False
+2026,PBKS,Yash Thakur,India,retained,160,,,,,,,,False
+2026,PBKS,Harpreet Brar,India,retained,150,,,,,,,,False
+2026,PBKS,Vishnu Vinod,India,retained,95,,,,,,,,False
+2026,PBKS,Xavier Bartlett,Australia,retained,80,,,,,,,,False
+2026,PBKS,Pyla Avinash,India,retained,30,,,,,,,,False
+2026,PBKS,Harnoor Singh,India,retained,30,,,,,,,,False
+2026,PBKS,Musheer Khan,India,retained,30,,,,,,,,False
+2026,PBKS,Suryansh Shedge,India,retained,30,,,,,,,,False
+2026,PBKS,Ben Dwarshuis,Australia,bought,440,100,81,Accelerated round,,All-rounder,Capped,,False
+2026,PBKS,Cooper Connolly,Australia,bought,300,200,154,Accelerated round,,All-rounder,Capped,,False
+2026,PBKS,Praveen Dubey,India,bought,30,30,149,Accelerated round,PBKS,Bowler,Uncapped,5,False
+2026,PBKS,Vishal Nishad,India,bought,30,30,212,Accelerated round,,All-rounder,Uncapped,,False
+2026,RCB,Virat Kohli,India,retained,2100,,,,,,,,False
+2026,RCB,Josh Hazlewood,Australia,retained,1250,,,,,,,,False
+2026,RCB,Phil Salt,England,retained,1150,,,,,,,,False
+2026,RCB,Rajat Patidar,India,retained,1100,,,,,,,,False
+2026,RCB,Jitesh Sharma,India,retained,1100,,,,,,,,False
+2026,RCB,Bhuvneshwar Kumar,India,retained,1075,,,,,,,,False
+2026,RCB,Rasikh Salam,India,retained,600,,,,,,,,False
+2026,RCB,Krunal Pandya,India,retained,575,,,,,,,,False
+2026,RCB,Yash Dayal,India,retained,500,,,,,,,,False
+2026,RCB,Tim David,Australia,retained,300,,,,,,,,False
+2026,RCB,Suyash Sharma,India,retained,260,,,,,,,,False
+2026,RCB,Jacob Bethell,England,retained,260,,,,,,,,False
+2026,RCB,Devdutt Padikkal,India,retained,200,,,,,,,,False
+2026,RCB,Nuwan Thushara,Sri Lanka,retained,160,,,,,,,,False
+2026,RCB,Romario Shepherd,West Indies,retained,150,,,,,,,,False
+2026,RCB,Swapnil Singh,India,retained,50,,,,,,,,False
+2026,RCB,Abhinandan Singh,India,retained,30,,,,,,,,False
+2026,RCB,Venkatesh Iyer,India,bought,700,200,10,Set 2: capped all-rounders (AL1),KKR,,,62,False
+2026,RCB,Mangesh Yadav,India,bought,520,30,126,Accelerated round,,All-rounder,Uncapped,,False
+2026,RCB,Jacob Duffy,New Zealand,bought,200,200,23,Set 4: capped fast bowlers (FA1),,,,,False
+2026,RCB,Jordan Cox,England,bought,75,75,89,Accelerated round,,Wicket-keeper,Capped,,False
+2026,RCB,Satvik Deswal,India,bought,30,30,118,Accelerated round,,All-rounder,Uncapped,,False
+2026,RCB,Vicky Ostwal,India,bought,30,30,121,Accelerated round,,All-rounder,Uncapped,,False
+2026,RCB,Vihaan Malhotra,India,bought,30,30,295,Accelerated round,,All-rounder,Uncapped,,False
+2026,RCB,Kanishk Chouhan,India,bought,30,30,313,Accelerated round,,All-rounder,Uncapped,,False
+2026,RR,Yashasvi Jaiswal,India,retained,1800,,,,,,,,False
+2026,RR,Riyan Parag,India,retained,1400,,,,,,,,False
+2026,RR,Ravindra Jadeja,India,retained,1400,,,,,,,,False
+2026,RR,Dhruv Jurel,India,retained,1400,,,,,,,,False
+2026,RR,Jofra Archer,England,retained,1250,,,,,,,,False
+2026,RR,Shimron Hetmyer,West Indies,retained,1100,,,,,,,,False
+2026,RR,Tushar Deshpande,India,retained,650,,,,,,,,False
+2026,RR,Sandeep Sharma,India,retained,400,,,,,,,,False
+2026,RR,Nandre Burger,South Africa,retained,350,,,,,,,,False
+2026,RR,Sam Curran,England,retained,240,,,,,,,,False
+2026,RR,Kwena Maphaka,South Africa,retained,150,,,,,,,,False
+2026,RR,Vaibhav Sooryavanshi,India,retained,110,,,,,,,,False
+2026,RR,Donovan Ferreira,South Africa,retained,100,,,,,,,,False
+2026,RR,Shubham Dubey,India,retained,80,,,,,,,,False
+2026,RR,Yudhvir Singh,India,retained,35,,,,,,,,False
+2026,RR,Lhuan-dre Pretorius,South Africa,retained,30,,,,,,,,False
+2026,RR,Ravi Bishnoi,India,bought,720,200,30,Set 5: capped spin bowlers (SP1),LSG,,,77,False
+2026,RR,Adam Milne,New Zealand,bought,240,200,98,Accelerated round,,Bowler,Capped,10,False
+2026,RR,Ravi Singh,India,bought,95,30,134,Accelerated round,,Wicket-keeper,Uncapped,,False
+2026,RR,Sushant Mishra,India,bought,90,30,59,Set 9: uncapped fast bowlers (UFA1),,,,,False
+2026,RR,Kuldeep Sen,India,bought,75,75,103,Accelerated round,PBKS,Bowler,Capped,12,False
+2026,RR,Yash Raj Punja,India,bought,30,30,64,Set 10: uncapped spin bowlers (USP1),,,,,False
+2026,RR,Vignesh Puthur,India,bought,30,30,65,Set 10: uncapped spin bowlers (USP1),MI,,,5,False
+2026,RR,Aman Rao,India,bought,30,30,114,Accelerated round,,Batter,Uncapped,,False
+2026,RR,Brijesh Sharma,India,bought,30,30,309,Accelerated round,,Bowler,Uncapped,,False
+2026,SRH,Heinrich Klaasen,South Africa,retained,2300,,,,,,,,False
+2026,SRH,Pat Cummins,Australia,retained,1800,,,,,,,,False
+2026,SRH,Travis Head,Australia,retained,1400,,,,,,,,False
+2026,SRH,Abhishek Sharma,India,retained,1400,,,,,,,,False
+2026,SRH,Ishan Kishan,India,retained,1125,,,,,,,,False
+2026,SRH,Harshal Patel,India,retained,800,,,,,,,,False
+2026,SRH,Nitish Kumar Reddy,India,retained,600,,,,,,,,False
+2026,SRH,Eshan Malinga,Sri Lanka,retained,120,,,,,,,,False
+2026,SRH,Brydon Carse,England,retained,100,,,,,,,,False
+2026,SRH,Jaydev Unadkat,India,retained,100,,,,,,,,False
+2026,SRH,Kamindu Mendis,Sri Lanka,retained,75,,,,,,,,False
+2026,SRH,Zeeshan Ansari,India,retained,40,,,,,,,,False
+2026,SRH,Smaran Ravichandran,India,retained,30,,,,,,,,False
+2026,SRH,Aniket Verma,India,retained,30,,,,,,,,False
+2026,SRH,Harsh Dubey,India,retained,30,,,,,,,,False
+2026,SRH,Liam Livingstone,England,bought,1300,200,11,Set 2: capped all-rounders (AL1),RCB,,,49,False
+2026,SRH,Jack Edwards,Australia,bought,300,50,346,Accelerated round,,All-rounder,Uncapped,,False
+2026,SRH,Salil Arora,India,bought,150,30,127,Accelerated round,,Wicket-keeper,Uncapped,,False
+2026,SRH,Shivam Mavi,India,bought,75,75,27,Set 4: capped fast bowlers (FA1),,,,32,False
+2026,SRH,Shivang Kumar,India,bought,30,30,44,Set 7: uncapped all-rounders (UAL1),,,,0,False
+2026,SRH,Sakib Hussain,India,bought,30,30,136,Accelerated round,,Bowler,Uncapped,,False
+2026,SRH,Onkar Tarmale,India,bought,30,30,142,Accelerated round,,Bowler,Uncapped,,False
+2026,SRH,Amit Kumar,India,bought,30,30,211,Accelerated round,,Bowler,Uncapped,,False
+2026,SRH,Praful Hinge,India,bought,30,30,251,Accelerated round,,Bowler,Uncapped,,False
+2026,SRH,Krains Fuletra,India,bought,30,30,275,Accelerated round,,All-rounder,Uncapped,,False

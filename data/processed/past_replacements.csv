@@ -1,0 +1,55 @@
+season,team,player_out,price_out_lakh,reason,date_out,player_in,price_in_lakh,temporary
+2025,MI,Allah Mohammad Ghazanfar,480,Back injury,2025-02-16,Mujeeb Ur Rahman,200,False
+2025,SRH,Brydon Carse,100,Toe injury,2025-03-06,Wiaan Mulder,75,False
+2025,MI,Lizaad Williams,75,Knee injury,2025-03-08,Corbin Bosch,75,False
+2025,DC,Harry Brook,625,National duty,2025-03-09,Sediqullah Atal,125,False
+2025,KKR,Umran Malik,75,Injury,2025-03-16,Chetan Sakariya,75,False
+2025,LSG,Mohsin Khan,400,ACL tear,2025-03-23,Shardul Thakur,200,False
+2025,CSK,Ruturaj Gaikwad,1800,Elbow injury,2025-04-10,Ayush Mhatre,75,False
+2025,GT,Glenn Phillips,200,Groin injury,2025-04-12,Dasun Shanaka,75,False
+2025,PBKS,Lockie Ferguson,200,Hamstring injury,2025-04-13,Kyle Jamieson,200,True
+2025,SRH,Adam Zampa,240,Shoulder injury,2025-04-14,Smaran Ravichandran,30,False
+2025,CSK,Gurjapneet Singh,220,Injury,2025-04-18,Dewald Brevis,220,False
+2025,MI,Vignesh Puthur,30,Shin bones injury,2025-05-01,Raghu Sharma,30,False
+2025,PBKS,Glenn Maxwell,420,Finger injury,2025-05-01,Mitchell Owen,300,False
+2025,CSK,Vansh Bedi,55,Ankle injury,2025-05-05,Urvil Patel,30,False
+2025,SRH,Smaran Ravichandran,30,Injury,2025-05-05,Harsh Dubey,30,False
+2025,RCB,Devdutt Padikkal,200,Right hamstring injury,2025-05-07,Mayank Agarwal,100,False
+2025,RR,Nitish Rana,420,Calf injury,2025-05-08,Lhuan-dre Pretorius,30,False
+2025,RR,Sandeep Sharma,400,Finger injury,2025-05-08,Nandre Burger,350,False
+2025,DC,Jake Fraser-McGurk,900,Personal reasons,2025-05-14,Mustafizur Rahman,600,True
+2025,GT,Jos Buttler,1575,National duty,2025-05-15,Kusal Mendis,75,True
+2025,LSG,Mayank Yadav,1100,Back injury,2025-05-15,Will O'Rourke,300,True
+2025,KKR,Rovman Powell,150,Tonsils,2025-05-15,Shivam Shukla,30,True
+2025,RCB,Lungi Ngidi,100,National duty,2025-05-19,Blessing Muzarabani,75,True
+2025,MI,Will Jacks,525,National duty,2025-05-20,Jonny Bairstow,525,True
+2025,MI,Ryan Rickelton,100,National duty,2025-05-20,Richard Gleeson,100,True
+2025,MI,Corbin Bosch,75,National duty,2025-05-20,Charith Asalanka,75,True
+2025,RCB,Jacob Bethell,260,National duty,2025-05-22,Tim Seifert,200,True
+2026,KKR,Mustafizur Rahman,920,BCCI request,2026-01-03,Blessing Muzarabani,75,False
+2026,MI,Atharva Ankolekar,30,Knee injury,2026-03-01,Krish Bhagat,30,False
+2026,KKR,Harshit Rana,400,Knee injury,2026-03-13,Navdeep Saini,75,False
+2026,CSK,Nathan Ellis,200,Hamstring injury,2026-03-19,Spencer Johnson,150,False
+2026,RR,Sam Curran,240,Groin injury,2026-03-19,Dasun Shanaka,200,False
+2026,SRH,Jack Edwards,300,Foot injury,2026-03-19,David Payne,150,False
+2026,KKR,Akash Deep,100,Lower-back injury,2026-03-21,Saurabh Dubey,30,False
+2026,RCB,Yash Dayal,500,Personal reasons,2026-03-24,,,False
+2026,DC,Ben Duckett,200,Personal reasons,2026-03-24,Rehan Ahmed,75,False
+2026,GT,Prithvi Raj,30,Injury,2026-03-25,Kulwant Khejroliya,30,False
+2026,LSG,Wanindu Hasaranga,200,NOC denied,2026-04-09,George Linde,100,False
+2026,SRH,Brydon Carse,100,Injury,2026-04-14,Dilshan Madushanka,75,False
+2026,CSK,Khaleel Ahmed,480,Quadriceps injury,2026-04-16,Kuldip Yadav,30,False
+2026,SRH,David Payne,150,Ankle injury,2026-04-16,Gerald Coetzee,200,False
+2026,GT,Tom Banton,200,Finger injury,2026-04-18,Connor Esterhuizen,75,False
+2026,CSK,Ayush Mhatre,30,Hamstring injury,2026-04-21,Akash Madhwal,30,False
+2026,MI,Mitchell Santner,200,Shoulder injury,2026-04-27,Keshav Maharaj,75,False
+2026,SRH,Shivam Mavi,45,Groin injury,2026-05-01,RS Ambrish,45,False
+2026,CSK,Ramakrishna Ghosh,30,Foot fracture,2026-05-03,Macneil Noronha,30,False
+2026,CSK,Jamie Overton,150,Thigh injury,2026-05-14,Dian Forrester,75,False
+2026,RCB,Nuwan Thushara,160,NOC denied,2026-05-15,Richard Gleeson,160,False
+2026,MI,Quinton de Kock,100,Wrist injury,2026-05-19,Mahipal Lomror,50,False
+2026,MI,Raj Angad Bawa,30,Ligament tear,2026-05-19,Ruchit Ahir,30,False
+2026,RR,Ravi Singh,95,Hamstring injury,2026-05-23,Emanjot Chahal,30,False
+2026,LSG,Mitchell Marsh,340,National duty,2026-05-23,,,False
+2026,KKR,Matheesha Pathirana,1800,Hamstring injury,2026-05-24,Luvnith Sisodia,30,False
+2026,RCB,Jacob Bethell,260,Finger injury,2026-05-24,,,False

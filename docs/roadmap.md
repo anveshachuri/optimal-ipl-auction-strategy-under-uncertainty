@@ -42,8 +42,8 @@ Data needed for each past auction: the auction list, sold prices, retained squad
 
 | Auction | Season to judge it by | Usable now? |
 | --- | --- | --- |
-| Mega auction, November 2024 | IPL 2025 | Yes, once prices and squads are collected |
-| Mini auction, December 2025 | IPL 2026 | Yes, once prices and squads are collected |
+| Mega auction, November 2024 | IPL 2025 | Prices, squads and results are in. Unsold players are missing |
+| Mini auction, December 2025 | IPL 2026 | Prices, squads and results are in. Unsold players are missing |
 | Mini auction, 16 December 2026 | IPL 2027 | Not until the season is played |
 
 Rules that keep it honest:
